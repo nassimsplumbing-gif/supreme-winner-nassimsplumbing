@@ -541,6 +541,12 @@ function servicePage(svc){
 
 <!-- ##### SECTION: VERCEL WEB ANALYTICS ##### -->
 <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+
+<!-- ##### SECTION: VERCEL SPEED INSIGHTS ##### -->
+<script type="module">
+  import { injectSpeedInsights } from '/_vercel/speed-insights/script.js';
+  injectSpeedInsights();
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -732,6 +738,12 @@ function indexPage(){
 
 <!-- ##### SECTION: VERCEL WEB ANALYTICS ##### -->
 <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+
+<!-- ##### SECTION: VERCEL SPEED INSIGHTS ##### -->
+<script type="module">
+  import { injectSpeedInsights } from '/_vercel/speed-insights/script.js';
+  injectSpeedInsights();
+</script>
 </head>
 <body>
 

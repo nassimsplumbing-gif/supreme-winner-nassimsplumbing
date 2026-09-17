@@ -538,6 +538,9 @@ function servicePage(svc){
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/ui.css">
+
+<!-- ##### SECTION: VERCEL WEB ANALYTICS ##### -->
+<script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -726,6 +729,9 @@ function indexPage(){
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/ui.css">
+
+<!-- ##### SECTION: VERCEL WEB ANALYTICS ##### -->
+<script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
 </head>
 <body>
 
